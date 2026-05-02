@@ -10,4 +10,4 @@
 
 ## Démarche et fonctionalités
 
-En tant que grand fan de [Person of Interest](https://fr.wikipedia.org/wiki/Person_of_Interest) je prendrai des inspirations pour l'esthétique.
+En tant que grand fan de [Person of Interest](https://fr.wikipedia.org/wiki/Person_of_Interest) et comme l'indique le nom, on souhaite se calquer sur "La Machine". Evidement l'objectif n'est pas de créer une IA omnisciente permettant de détecter les attentats. **L'objectif est de créer un systeme permettant de facilement intégrer et traiter des données de sources diverses**
